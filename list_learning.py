@@ -20,5 +20,10 @@ number = [2, 4, 6, 7, 2, 7]
 # print(number)
 # number.pop(5)
 # print(number)
-result = list(map(lambda x : x ** 2 , number))
-print(result)
+# result = list(map(lambda x : x ** 2 , number))
+# print(result)
+
+name = "python"
+
+result1 = list(map(str.capitalize ,name))
+print(result1)
