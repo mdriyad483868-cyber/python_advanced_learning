@@ -27,3 +27,12 @@ name = "python"
 
 result1 = list(map(str.capitalize ,name))
 print(result1)
+
+#example of lambda function
+multipy = (lambda x , y : x + y)
+print(multipy(10 , 20))
+
+#odd or even cheak
+
+cheak = (lambda x : "even" if x % 2 == 0 else "odd")
+print(cheak(number))
