@@ -15,3 +15,7 @@ for key ,value in student.items():
     
 
 print(sorted(student.items()))
+
+result = list(filter(lambda x : x[0] ,student))
+print(result)
+
