@@ -35,4 +35,4 @@ print(multipy(10 , 20))
 #odd or even cheak
 
 cheak = (lambda x : "even" if x % 2 == 0 else "odd")
-print(cheak(number))
+print(cheak())
