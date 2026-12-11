@@ -19,3 +19,9 @@ print(sorted(student.items()))
 result = list(filter(lambda x : x[0] ,student))
 print(result)
 
+print(student.get("name"))
+
+result = student.setdefault("Class" , "11")
+print(result)
+print(student)
+
